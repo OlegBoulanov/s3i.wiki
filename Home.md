@@ -147,8 +147,8 @@ Save C:\Users\current-user\AppData\Local\Temp\s3i\deployment.s3.amazonaws.com\us
 
 __Downgrading or change of product properties__
 
-Can be done the same way, as upgrading, but the version in the URL should be earlier than already installed, 
-and the newer version of the product will be uninstalled first, and then the earlier version will be installed back.
+Can be done the same way, as upgrading, but the version in the URL should be earlier than the one already installed, 
+and newer (or same) version of the product will be uninstalled first, and then the earlier version will be installed back.
 
 __Uninstalling product:__
 

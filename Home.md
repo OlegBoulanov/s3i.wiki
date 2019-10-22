@@ -13,20 +13,20 @@ installers from remote storage (only public Web server, like GitHub Releases, or
 ## Setup Example
 
 ```
-           command line to run on host       S3/http
+           command line to run on host          S3/http
 /------\                                    /--------------\
-| Host | -- s3i http://../products.ini--->  | products.ini |   host (group) configuration file
-\------/                                    \--------------/
+| Host | -- s3i http://../products.ini--->  | products.ini |   host (group of hosts) 
+\------/                                    \--------------/     configuration file
   /|\                                             | |
-   |               S3/http                        | |  links to products to be downloaded and installed
-   |              /-------\                       | |
+   |               S3/http                        | |  links to products
+   |              /-------\                       | |   to be downloaded and installed
    \------------  | *.msi |---\  <----------------/ |
   download        \-------/   |  <------------------/
  and install          \-------/  
                         /|\
                          |        /--------------\
-                         \--------| CI/CD system | uploads *.msi(s) to version-specific subfolders
-                                  \--------------/
+              upload     \--------| CI/CD system | 
+     to version-named subfolders  \--------------/
 ```
 s3i reads configuration files, specified in command line, downloads and caches product installers and properties, 
 and performs required installations, upgrades, or downgrades by invoking Windows msiexec.exe with proper arguments.

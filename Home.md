@@ -19,8 +19,8 @@ installers from remote storage (only public Web server, like GitHub Releases, or
 \------/                                    \--------------/     configuration file
   /|\                                             | |
    |               S3/http                        | |  links to products
-   |              /-------\                       | |   to be downloaded and installed
-   \------------  | *.msi |---\  <----------------/ |
+   |              /-------\                       | |   to be downloaded
+   \------------  | *.msi |---\  <----------------/ |   and installed
   download        \-------/   |  <------------------/
  and install          \-------/  
                         /|\

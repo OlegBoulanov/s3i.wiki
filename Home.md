@@ -1,5 +1,3 @@
-# s3i Functionality
-
 ## Use case
 Having a fleet of (real, not virtual) Windows computers, we need to automate software installation and configuration, 
 depending on individual or group settings. Software amy be produced by a separate CI/CD system and uploaded to version 

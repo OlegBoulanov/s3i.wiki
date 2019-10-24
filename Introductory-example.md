@@ -1,6 +1,8 @@
 Download and install latest version of s3i.msi from [Releases page](https://github.com/OlegBoulanov/s3i/releases), and run in Windows command line:
 
-`s3i https://raw.githubusercontent.com/OlegBoulanov/s3i/develop/Examples/Config.ini --verbose --dryrun`
+```
+s3i https://raw.githubusercontent.com/OlegBoulanov/s3i/develop/Examples/Config.ini --verbose --dryrun
+```
 
 Output should look like that:
 ```

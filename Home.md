@@ -164,9 +164,9 @@ set s3i_args= https://install.company.s3.amazonaws.com/Test/Group/products.ini -
 ```
 
 Running s3i with no arguments (or at `s3i` service startup) will result in using arguments taken from this variable. To see help info, run it with --help key:
-'''
+```
 s3i --help
-'''
+```
 
 ### s3i Windows Service
 

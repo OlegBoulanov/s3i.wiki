@@ -63,7 +63,7 @@ NotSoImportant = but we pass it anyway, just for fun
 [EvenMoreUseless]
 HelloWorld = You welcome!
 ```
-## Use
+## Command line use
 
 __Printing s3i help info__
 ```
@@ -157,7 +157,7 @@ from `[$products$]` section of the config file, and run s3i again.
 
 ### s3i Windows Service
 
-`s3i service` runs s3i with service arguments passed to the program at Windows startup.
+`s3i service` runs s3i with arguments specified in `__s3i_args--` environment variable.
 
 `CMDLINEARGS` s3i.msi installer property allows to set s3i command line parameters for the service at service installation time:
 `C:\>msiexec /i s3i.msi CMDLINEARGS="https://install.company.com.s3.amazonaws.com/Test/Group/products.ini --verbose"`

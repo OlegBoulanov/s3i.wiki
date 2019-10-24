@@ -163,7 +163,7 @@ Default command line arguments can be set in `s3i_args` environment variable:
 set s3i_args= https://install.company.s3.amazonaws.com/Test/Group/products.ini --verbose
 ```
 
-Running s3i with no arguments (or at `s3i` service startup) will result in using arguments taken from this variable. To see help info, run it with --help key:
+Running s3i with no arguments (or at `s3i` service startup) will result in using the arguments specified in this variable. To see help info, run it with --help key:
 ```
 s3i --help
 ```

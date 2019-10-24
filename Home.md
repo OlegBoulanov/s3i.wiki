@@ -157,10 +157,16 @@ from `[$products$]` section of the config file, and run s3i again.
 
 ### s3i Windows Service
 
-`s3i service` runs s3i with arguments specified in `__s3i_args--` environment variable.
+`s3i` service runs s3i command line tool with arguments specified in `s3i_args` environment variable.
 
-`CMDLINEARGS` s3i.msi installer property allows to set s3i command line parameters for the service at service installation time:
-`C:\>msiexec /i s3i.msi CMDLINEARGS="https://install.company.com.s3.amazonaws.com/Test/Group/products.ini --verbose"`
+`CMDLINEARGS` s3i.msi installer property allows to set `s3i service` parameters at service installation time:
+```
+Service Parameters:
+ -p, --path <path-to-exe>       Process executable path [installed service folder\s3i.exe]
+ -d, --delay <timespan>         Process start delay [00:00:08]
+ -t, --timeout <timespan>       Process timeout [00:05:00]
+ -l, --level <log-level>        Logging level [Information]
+```
 
 ### s3i_args Environment variable
 

@@ -167,7 +167,7 @@ Running s3i with no arguments (or at `s3i` service startup) will result in using
 ```
 s3i --help
 ```
-To be available to s3i service, system environment variable should be set.
+To be available to s3i service, system environment variable with the same name should be set, otherwise service would do essentially nothing.
 
 ### s3i Windows Service
 

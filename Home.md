@@ -155,6 +155,19 @@ from `[$products$]` section of the config file, and run s3i again.
 
 ## Simple automation
 
+### Default command line arguments
+
+Default command line arguments can be set in `s3i_args` environment variable:
+
+```
+set s3i_args= https://install.company.s3.amazonaws.com/Test/Group/products.ini --verbose
+```
+
+Running s3i with no arguments (or at `s3i` service startup) will result in using arguments taken from this variable. To see help info, run it with --help key:
+'''
+s3i --help
+'''
+
 ### s3i Windows Service
 
 `s3i` service runs s3i command line tool with arguments specified in `s3i_args` environment variable.
@@ -168,9 +181,4 @@ Service Parameters:
  -l, --level <log-level>        Logging level [Information]
 ```
 
-### s3i_args Environment variable
-
-`set s3i_args= https://install.company.s3.amazonaws.com/Test/Group/products.ini --verbose`
-
-Running s3i with no arguments will now produce the same result as in examples above
 

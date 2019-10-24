@@ -172,9 +172,12 @@ s3i --help
 
 `s3i` service runs s3i command line tool with arguments specified in `s3i_args` environment variable.
 
-`CMDLINEARGS` s3i.msi installer property allows to set `s3i service` parameters at service installation time:
+`CMDLINEARGS` `s3i.msi` installer property sets `s3i service` parameters at service installation time, for example:
+```
+msiexec /i s3i.msi CMDLINEARGS="-d 00:00:30 -t 00:10:00 -l Warning"
 ```
 Service Parameters:
+```
  -p, --path <path-to-exe>       Process executable path [installed service folder\s3i.exe]
  -d, --delay <timespan>         Process start delay [00:00:08]
  -t, --timeout <timespan>       Process timeout [00:05:00]

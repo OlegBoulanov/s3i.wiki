@@ -8,7 +8,7 @@ A newer version would be installed over existing one in one pass, reinstall (to 
 would require uninstall, followed by install.
 
 s3i allows to install/upgrade/downgrade software packaged for Microsoft Installer, downloading configuration files and 
-installers from remote storage (only public Web server, like GitHub Releases, or AWS S3 bucket supported recently)
+installers from remote storage (only generic Web server, like GitHub Releases, or AWS S3 bucket supported recently)
 
 ## Setup Example
 
@@ -18,7 +18,7 @@ installers from remote storage (only public Web server, like GitHub Releases, or
 | Host | -- s3i http://../products.ini--->  | products.ini |   host (group of hosts) 
 \------/                                    \--------------/     configuration file
   /|\                                             | |
-   |               S3/http                        | |  links to products
+   |            S3/GitHubR/http                   | |  links to products
    |              /-------\                       | |   to be downloaded
    \------------  | *.msi |---\  <----------------/ |   and installed
   download        \-------/   |  <------------------/

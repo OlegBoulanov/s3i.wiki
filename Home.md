@@ -8,7 +8,7 @@ A newer version would be installed over existing one in one pass, reinstall (to 
 would require uninstall, followed by install.
 
 s3i allows to install/upgrade/downgrade software packaged for Microsoft Installer, downloading configuration files and 
-installers from remote storage (only generic Web server, like GitHub Releases, or AWS S3 bucket supported recently)
+installers from local or remote location (http/file Uri not requiring user credentials supported, or AWS S3 with profile credentials)
 
 ## Setup Example
 

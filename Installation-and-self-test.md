@@ -12,11 +12,8 @@ Output should be similar to that:
 Products [1]:
   UselessProduct: https://github.com/OlegBoulanov/s3i/releases/download/v1.0.267/wixExample.msi => C:\Users\olegb\AppData\Local\Temp\s3i\github.com\OlegBoulanov\s3i\releases\download\v1.0.267\wixExample.msi
     UselessProperty = doing nothing at all
-Uninstall [1]:
-  https://github.com/OlegBoulanov/s3i/releases/download/v1.0.267/wixExample.msi
 Install [1]:
   https://github.com/OlegBoulanov/s3i/releases/download/v1.0.267/wixExample.msi
-(DryRun) Uninstall C:\Users\olegb\AppData\Local\Temp\s3i\github.com\OlegBoulanov\s3i\releases\download\v1.0.267\wixExample.msi
 (DryRun) Download 1 product:
   https://github.com/OlegBoulanov/s3i/releases/download/v1.0.267/wixExample.msi
 (DryRun) Install C:\Users\olegb\AppData\Local\Temp\s3i\github.com\OlegBoulanov\s3i\releases\download\v1.0.267\wixExample.msi

@@ -39,8 +39,8 @@ installers from local or remote location (http/file Uri not requiring user crede
               upload     \--------| CI/CD system | 
      to version-named subfolders  \--------------/
 ```
-s3i reads configuration files, specified in command line, downloads and caches product installers and properties, 
-and performs required installations, upgrades, or downgrades by invoking Windows msiexec.exe with proper arguments.
+s3i reads configuration files, specified in command line, downloads and caches product installers and properties in the staging area, 
+and performs required uninstalls, installations, upgrades, or downgrades by invoking Windows msiexec.exe with proper arguments.
 
 ### AWS S3 prerequisites
 

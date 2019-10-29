@@ -74,7 +74,7 @@ NotSoImportant = but we pass it anyway, just for fun
 [EvenMoreUseless]
 HelloWorld = You welcome!
 ```
-## Command line use
+## Running from Command Line
 
 __Printing s3i help info__
 ```

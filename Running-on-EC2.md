@@ -2,4 +2,4 @@ EC2 instance usually starts with a role assigned. To use that role in credential
 
     [default]
     role_arn = arn:aws:iam::<account-id>:role/<role-name>
-     credential_source = Ec2InstanceMetadata
+    credential_source = Ec2InstanceMetadata

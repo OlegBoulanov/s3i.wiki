@@ -1,3 +1,7 @@
+Install s3i first:
+
+    msiexec /i https://github.com/OlegBoulanov/s3i/releases/download/v1.0.306/s3i.msi
+
 EC2 instance usually starts with a role assigned. To use that role in credentials, add these lines to profile:
 
     [default]

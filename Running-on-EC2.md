@@ -8,6 +8,7 @@ EC2 instance usually starts with a role assigned. To use that role in credential
     role_arn = arn:aws:iam::<account-id>:role/<role-name>
     credential_source = Ec2InstanceMetadata
 
+More details can be found here: https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-role.html
 also, security policy requires a statement:
 
         {

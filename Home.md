@@ -29,7 +29,7 @@ installers from local or remote location (http/file Uri not requiring user crede
 | Host | -- s3i http://../products.ini--->  | products.ini |   host (group of hosts) 
 \------/                                    \--------------/     configuration file
   /|\                                             | |
-   |            S3/GitHubR/http                   | |  links to products
+   |            S3/GitHub/http                    | |  links to products
    |              /-------\                       | |   to be downloaded
    \------------  | *.msi |---\  <----------------/ |   and installed
   download        \-------/   |  <------------------/

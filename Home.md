@@ -61,10 +61,15 @@ Configuration file contains one or several product specifications:
 
 Here is an example of `products.ini` file:
 ```
+[$define$]
+$deploymentBase$ = https://deployment.s3.amazonaws.com
+$ssm_param$ = ${ssm:/local/params/something}
+$env_var$ = ${env:VARNAME}
+
 ; List of product name = installer URL
 [$products$]
-SomethingUseless = https://deployment.s3.amazonaws.com/useless.product/develop/1.2.3-beta2+test/installer.msi
-EvenMoreUseless = https://deployment.s3.amazonaws.com/other.product/release/3.7.5/setup.msi
+SomethingUseless = $deploymentBase$/useless.product/develop/1.2.3-beta2+test/installer.msi
+EvenMoreUseless = $deploymentBase$/other.product/release/3.7.5/setup.msi
 
 ; Sections specify optional product properties
 [SomethingUseless]
@@ -74,6 +79,11 @@ NotSoImportant = but we pass it anyway, just for fun
 [EvenMoreUseless]
 HelloWorld = You welcome!
 ```
+
+$define$ section keys get replaced in all entry values
+
+${ssm:} and ${env:} entries get replaces with AWS Simple Systems Management Parameter values, and environment variables.
+
 ## Running from Command Line
 
 __Printing s3i help info__

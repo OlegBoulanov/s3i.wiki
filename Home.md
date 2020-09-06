@@ -84,7 +84,9 @@ $define$ section keys get replaced in all entry values
 
 ${ssm:} and ${env:} entries get replaces with AWS Simple Systems Management Parameter values, and environment variables. These entries get expanded recursively, as other variables, and default values can be specified for missing SSM or ENV variables.
 
-###Variables
+### Variables
+
+Variable reference is provided as ${type:name} or ${type:name?default}.
 
 List of variables can also be supplied in a separate, yaml-like format file, using -z command line option
 

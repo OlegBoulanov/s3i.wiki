@@ -88,6 +88,20 @@ ${ssm:} and ${env:} entries get replaces with AWS Simple Systems Management Para
 
 Variable reference is provided as ${type:name} or ${type:name?default}.
 
+Consider these examples:
+```
+Assert.AreEqual(3, vars.Count);
+Assert.AreEqual("== 1+222", vars["three"]);	            
+Assert.AreEqual("1", vars["one"]);
+Assert.AreEqual("== 1+222", vars.Expand("${three}"));	            
+Assert.AreEqual("222", vars["two"]);
+Assert.AreEqual("== 1+222 ==", vars["three"]);
+Assert.AreEqual("== 1+222 ==", vars.Expand("${nope?${three}}"));
+Assert.AreEqual("== 1+222 ==", vars.Expand("${three?nope}"));
+Assert.AreEqual("== 1+222 ==", vars.Expand("${three?${two}}"));
+Assert.AreEqual("== 1+222 ==", vars.Expand("${three?${nope}}"));
+```
+
 List of variables can also be supplied in a separate, yaml-like format file, using -z command line option
 
 ## Running from Command Line

@@ -102,7 +102,7 @@ Assert.AreEqual("== 1+222 ==", vars.Expand("${three?${two}}"));
 Assert.AreEqual("== 1+222 ==", vars.Expand("${three?${nope}}"));
 ```
 
-List of variables can also be supplied in a separate, yaml-like format file, using -z command line option
+List of variables can also be supplied in a separate, yaml-like format file, using `-z (--vars) <path.yaml>` command line option
 
 ## Running from Command Line
 

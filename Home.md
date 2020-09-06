@@ -82,7 +82,11 @@ HelloWorld = You welcome!
 
 $define$ section keys get replaced in all entry values
 
-${ssm:} and ${env:} entries get replaces with AWS Simple Systems Management Parameter values, and environment variables.
+${ssm:} and ${env:} entries get replaces with AWS Simple Systems Management Parameter values, and environment variables. These entries get expanded recursively, as other variables, and default values can be specified for missing SSM or ENV variables.
+
+###Variables
+
+List of variables can also be supplied in a separate, yaml-like format file, using -z command line option
 
 ## Running from Command Line
 

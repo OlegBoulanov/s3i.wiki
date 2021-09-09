@@ -108,22 +108,26 @@ List of variables can also be supplied in a separate, yaml-like format file, usi
 
 __Printing s3i help info__
 ```
-C:\Users\current-user>s3i
-s3i: msi package batch installer v1.0.12345
+PS C:\Users\rdp> s3i --help
+s3i: msi package batch installer v1.0.386
  Usage:
   s3i [<option> ...] <products> ...
  Options:
-  -h, --help                        Print this help info [False]
+  -h, --help                        Print this help info [True]
   -p, --profile <profile-name>      AWS user profile name [default]
+  -r, --region <region-name>        AWS default region name [us-east-1]
   -x, --prefixes <list>             List of comma separated allowed version prefixes [v,V,ver,Ver]
   -e, --envvar <var-name>           Environment variable name (default command line) [s3i_args]
-  -s, --stage <path>                Path to staging folder [/home/olegb/Temp/s3i]
+  -z, --vars <path>                 Path to variables file (yaml map format) []
+  -s, --stage <path>                Path to staging folder [C:\Users\rdp\AppData\Local\Temp\2\s3i]
   -c, --clean                       Clear staging folder at startup [False]
   -m, --msiexec <path>              MsiExec command [msiexec.exe]
   -a, --msiargs <args>              MsiExec extra args [/passive]
   -t, --timeout <timespan>          Installation timeout [00:03:00]
   -d, --dryrun                      Dry run [False]
   -v, --verbose                     Print full log info [False]
+
+PS C:\Users\rdp>
 ```
 
 __Dry run (running with no actual installation)__
